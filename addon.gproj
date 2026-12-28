@@ -1,0 +1,22 @@
+GameProject {
+ ID "DRL_Vehiculos_de_Emergencia"
+ GUID "C8328F67D8A177E5"
+ TITLE "DRL Vehiculos de Emergencia"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE : PC {
+  }
+  GameProjectConfig XBOX_SERIES : PC {
+  }
+  GameProjectConfig PS4 : PC {
+  }
+  GameProjectConfig PS5 : PC {
+  }
+  GameProjectConfig HEADLESS : PC {
+  }
+ }
+}

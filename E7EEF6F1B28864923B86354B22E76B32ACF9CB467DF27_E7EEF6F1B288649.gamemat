@@ -1,0 +1,27 @@
+GameMaterial : "{F12BD66D5E2B4906}Common/Materials/Game/Core/metal_base.gamemat" {
+ "Physics material" "{439C1A3B5A3C7EE6}Common/Materials/Physics/metal.physmat"
+ SoundInfo SoundInfo "{515AB906E144139F}" {
+  SurfaceSignalValue 6100
+ }
+ HitEffectInfo HitEffectInfo "{527CE8381FCCFE3F}" {
+  DecalMaterial "{529A5FCA0A311BBF}Assets/Decals/Metal/Impact/Data/Decal_Impact_Metal_01.emat"
+  BayonetHitParticleEffect "{3C882F5664B8DFAD}Particles/_test/hit_tiny/Hit_metal_enter_tiny_01.ptc"
+ }
+ BallisticInfo BallisticInfo "{527AC07820E8FEB9}" {
+ }
+ ParticleEffectInfo ParticleEffectInfo "code|default" {
+  VehicleDust {
+   "{9ADCD3EA0314A5FA}Particles/Vehicle/Vehicle_dust_medium_wheel_default.ptc"
+   "{F177DD57801DEF5F}Particles/Vehicle/Helicopter_Rotor_Wash_Solid.ptc"
+   "{58FA2141F84761E2}Particles/Vehicle/Helicopter/Rotor Collision Effects/Helicopter_Rotor_Collision_Main_Metal.ptc"
+  }
+  Blast {
+   "{CC6D295E7121ED6F}Particles/Blasts/Blast_tiny_metal.ptc"
+   "{995F6713F9294816}Particles/Blasts/Blast_small_metal.ptc"
+   "{71561DB4CC756249}Particles/Blasts/Blast_medium_metal.ptc"
+   "{A8975C4094D0A7C3}Particles/Blasts/Blast_big_metal.ptc"
+   "{2C7486D2E7E40717}Particles/Blasts/Blast_huge_default.ptc"
+   "{0B2937AAFA6EA260}Particles/Weapon/Blast_Mortar_Default.ptc"
+  }
+ }
+}
